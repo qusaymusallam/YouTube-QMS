@@ -1,6 +1,10 @@
-# YouTube QMS
+<p align="center">
+  <img src="%D8%B4%D8%B9%D8%A7%D8%B1%20QM.png" alt="QM Logo" width="220">
+</p>
 
-**Developer by: Qusayy Musallam**
+<h1 align="center">YouTube QMS</h1>
+
+<p align="center"><strong>Developer by: Qusayy Musallam</strong></p>
 
 يوتيوب **QMS** — نسخة يوتيوب معدّلة بهوية **QM** الكاملة، ومنشئ آلي
 (Builder) بيبنيها بأمر واحد: بدون إعلانات، تشغيل بالخلفية، وكل
