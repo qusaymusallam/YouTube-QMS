@@ -6,12 +6,22 @@
 
 <p align="center"><strong>Developer by: Qusayy Musallam</strong></p>
 
+## ⬇️ التنزيل المباشر
+
+ثبّت **MicroG-RE أولاً** (لازم لتسجيل الدخول بحسابك)، وبعدين ثبّت YouTube QMS:
+
+1. [تنزيل MicroG-RE 7.6.2](https://github.com/qusaymusallam/YouTube-QMS/releases/download/v21.35.448-qms/MicroG-RE-7.6.2-universal.apk)
+2. [تنزيل YouTube QMS 21.35.448](https://github.com/qusaymusallam/YouTube-QMS/releases/download/v21.35.448-qms/YouTube-QMS-21.35.448-qms2.6.0-premium-pin-qms-about-qms-strings-universal.apk)
+
+أو شوف كل الإصدارات من صفحة [Releases](https://github.com/qusaymusallam/YouTube-QMS/releases).
+
 يوتيوب **QMS** — نسخة يوتيوب معدّلة بهوية **QM** الكاملة، ومنشئ آلي
 (Builder) بيبنيها بأمر واحد: بدون إعلانات، تشغيل بالخلفية، وكل
 مزايا يوتيوب بريميوم تقريباً، وبدون روت.
 
-> ملاحظة: هذا المستودع يحتوي على **المنشئ (Builder)** فقط، مش ملف
-> APK جاهز. المنشئ بيعدّل نسخة يوتيوب الرسمية على جهازك محلياً.
+> ملاحظة: التطبيق الجاهز موجود بقسم **Releases** فوق. والمستودع
+> يحتوي كمان على **المنشئ (Builder)** اللي بيعدّل نسخة يوتيوب
+> الرسمية على جهازك محلياً إذا بدك تبني نسختك بنفسك.
 
 ## المزايا ✨
 
