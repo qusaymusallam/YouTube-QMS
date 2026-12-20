@@ -1,0 +1,19 @@
+# Signing secrets — never commit
+*.keystore
+*.keystore.password
+*.password
+
+# Build cache and outputs
+.cache/
+release/
+release-car/
+release-car-*/
+__pycache__/
+*.pyc
+
+# App packages
+*.apk
+*.apkm
+*.xapk
+*.ipa
+*.zip
