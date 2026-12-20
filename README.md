@@ -10,8 +10,10 @@
 
 ثبّت **MicroG-RE أولاً** (لازم لتسجيل الدخول بحسابك)، وبعدين ثبّت YouTube QMS:
 
-1. [تنزيل MicroG-RE 7.6.2](https://github.com/qusaymusallam/YouTube-QMS/releases/download/v21.35.448-qms/MicroG-RE-7.6.2-universal.apk)
-2. [تنزيل YouTube QMS 21.35.448](https://github.com/qusaymusallam/YouTube-QMS/releases/download/v21.35.448-qms/YouTube-QMS-21.35.448-universal.apk)
+1. [تنزيل MicroG-QMS 7.6.2](https://github.com/qusaymusallam/YouTube-QMS/releases/download/v21.35.448-qms/MicroG-QMS-7.6.2.apk)
+2. [تنزيل YouTube QMS 21.35.448](https://github.com/qusaymusallam/YouTube-QMS/releases/download/v21.35.448-qms/YouTube-QMS-21.35.448.apk)
+
+اسم حزمة التطبيق (Package): `app.qms.android.youtube`
 
 أو شوف كل الإصدارات من صفحة [Releases](https://github.com/qusaymusallam/YouTube-QMS/releases).
 
