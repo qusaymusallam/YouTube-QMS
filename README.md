@@ -45,4 +45,5 @@
 
 ---
 
-**Developer by: Qusayy Musallam** ©
+Developer by: Qusayy Musallam ©
+[قصي مسلم - لبرمجة السيارات](https://www.facebook.com/share/1A9U4s3H8g/)
