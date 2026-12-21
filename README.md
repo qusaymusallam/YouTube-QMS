@@ -8,9 +8,9 @@
 
 ## ⬇️ التنزيل المباشر
 
-ثبّت **MicroG-RE أولاً** (لازم لتسجيل الدخول بحسابك)، وبعدين ثبّت YouTube QMS:
+ثبّت **MicroG QMS أولاً** (لازم لتسجيل الدخول بحسابك)، وبعدين ثبّت YouTube QMS:
 
-1. [تنزيل MicroG-QMS 7.6.2](https://github.com/qusaymusallam/YouTube-QMS/releases/download/v21.35.448-qms/MicroG-QMS-7.6.2.apk)
+1. [تنزيل MicroG QMS 7.6.2](https://github.com/qusaymusallam/YouTube-QMS/releases/download/v21.35.448-qms/MicroG_QMS_7.6.2.apk)
 2. [تنزيل YouTube QMS 21.35.448](https://github.com/qusaymusallam/YouTube-QMS/releases/download/v21.35.448-qms/YouTube-QMS-21.35.448.apk)
 
 اسم حزمة التطبيق (Package): `app.qms.android.youtube`
@@ -49,7 +49,7 @@
 ## كيف تبنيها 🛠️
 
 المنشئ بينزّل كل شي لحاله (Java 21 إذا لزم، أدوات التعديل، نسخة
-يوتيوب الرسمية بعد التحقق من توقيع Google، وMicroG-RE):
+يوتيوب الرسمية بعد التحقق من توقيع Google، وMicroG QMS):
 
 ```sh
 ./build.sh            # Linux / macOS
@@ -60,8 +60,8 @@ python3 build.py      # أي نظام فيه Python 3.9+
 الناتج بيطلع بمجلد `release/`:
 
 - `YouTube-QMS-<version>-universal.apk` — التطبيق الجاهز
-- `MicroG-RE-<version>-universal.apk` — **ثبّته أول**، لأنه تسجيل
-  الدخول بحساب Google بيصير من خلاله (MicroG-RE / GmsCore) بدل
+- `MicroG QMS-<version>-universal.apk` — **ثبّته أول**، لأنه تسجيل
+  الدخول بحساب Google بيصير من خلاله (MicroG QMS / GmsCore) بدل
   خدمات Google Play، وبدون روت
 
 لنسخة السيارة:
